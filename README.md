@@ -7,16 +7,7 @@
 <a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
 </p>
 
-¡Perfecto, Byron!
-Aquí tienes un **README.md profesional**, claro y completo, ideal para cualquier proyecto Laravel que se descargue desde GitHub.
 
-Puedes copiarlo tal cual o decirme si quieres personalizarlo con el nombre del proyecto, capturas, versiones, etc.
-
----
-
-# 📄 **README.md sugerido (completo y limpio)**
-
-````md
 # 🧾 Inventario – Proyecto Laravel
 
 Este es un sistema de inventario desarrollado en **Laravel**, pensado para gestionar productos, existencias y operaciones internas.  
