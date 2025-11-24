@@ -141,11 +141,7 @@ El proyecto estará disponible en:
 
 ---
 
-## 🤝 Contribuciones
 
-Si deseas contribuir, crea un **fork**, realiza tus cambios y envía un **pull request**.
-
----
 
 ## 📄 Licencia
 
