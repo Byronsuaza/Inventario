@@ -143,10 +143,4 @@ El proyecto estará disponible en:
 
 
 
-## 📄 Licencia
-
-Este proyecto es de uso académico y personal.
-Puedes modificarlo según tus necesidades.
-
-
 
